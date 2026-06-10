@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Apple x Viva Nuts Smart Nut Box landing page for precision nutrition, Apple Watch pairing, Health integration, and customer testimonials."
+    />
+    <title>Apple x Viva Nuts Smart Nut Box</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#hero" aria-label="Apple x Viva Nuts home">
+        <span class="brand-mark" aria-hidden="true">Apple</span>
+        <span class="brand-cross" aria-hidden="true">x</span>
+        <span class="brand-mark">Viva Nuts</span>
+      </a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#features">Features</a>
+        <a href="#health">Health</a>
+        <a href="#testimonials">Stories</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Apple Watch collaborative product</p>
+          <h1>Apple x Viva Nuts Smart Nut Box</h1>
+          <p class="hero-tagline">Precision Nutrition for a Smarter Future.</p>
+          <div class="button-row" aria-label="Primary actions">
+            <a class="button button-dark" href="#features">Explore Features</a>
+            <a class="button button-light" href="#testimonials">Watch Testimonials</a>
+          </div>
+        </div>
+        <figure class="hero-visual" aria-hidden="true">
+          <img
+            src="./assets/product-closeup.webp"
+            alt=""
+            fetchpriority="high"
+            width="432"
+            height="243"
+          />
+        </figure>
+      </section>
+
+      <section class="section-shell product-section" id="features" aria-labelledby="design-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Product Design</p>
+          <h2 id="design-title">A calmer way to measure every handful.</h2>
+          <p>
+            A minimal aluminum alloy exterior, soft corner geometry, and a lid display designed to
+            make daily nutrition feel effortless.
+          </p>
+        </div>
+        <div class="product-grid" id="productCards"></div>
+      </section>
+
+      <section class="section-shell integration-section" id="setup" aria-labelledby="setup-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Setup & Apple Watch Integration</p>
+          <h2 id="setup-title">Pair once. Track naturally.</h2>
+        </div>
+        <div class="setup-layout">
+          <figure class="media-panel reveal">
+            <img
+              src="./assets/watch-tap.webp"
+              alt="User tapping the Smart Nut Box sensing ring while wearing Apple Watch"
+              loading="lazy"
+              decoding="async"
+              width="432"
+              height="243"
+            />
+          </figure>
+          <div class="steps" id="setupSteps"></div>
+        </div>
+      </section>
+
+      <section class="section-shell health-section" id="health" aria-labelledby="health-title">
+        <div class="health-copy reveal">
+          <p class="eyebrow">Health Integration</p>
+          <h2 id="health-title">Native-feeling insights, from nut intake to focus.</h2>
+          <p>
+            The Smart Nut Box translates weight, timing, and ingredient data into clear daily
+            guidance inside an iPhone-style Health view.
+          </p>
+        </div>
+        <div class="iphone-stage reveal">
+          <figure class="phone-frame">
+            <img
+              src="./assets/health-app.webp"
+              alt="iPhone-style Health app view showing daily Omega-3 goal and mental alertness"
+              loading="lazy"
+              decoding="async"
+              width="432"
+              height="243"
+            />
+          </figure>
+          <div class="health-metrics" id="healthMetrics"></div>
+        </div>
+      </section>
+
+      <section class="section-shell exploded-section" id="inside" aria-labelledby="inside-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Internal Exploded View</p>
+          <h2 id="inside-title">Precision beneath the shell.</h2>
+        </div>
+        <div class="exploded-layout">
+          <figure class="media-panel reveal">
+            <img
+              src="./assets/exploded-view.webp"
+              alt="Exploded view of Smart Nut Box showing shell, nut compartment, sensors, chip, and battery"
+              loading="lazy"
+              decoding="async"
+              width="432"
+              height="243"
+            />
+          </figure>
+          <div class="component-list" id="componentList"></div>
+        </div>
+      </section>
+
+      <section class="lifestyle-section" id="lifestyle" aria-labelledby="lifestyle-title">
+        <div class="lifestyle-image reveal">
+          <img
+            src="./assets/lifestyle.webp"
+            alt="Outdoor user carrying Smart Nut Box on a backpack with decorative cords and iPhone notification"
+            loading="lazy"
+            decoding="async"
+            width="432"
+            height="243"
+          />
+        </div>
+        <div class="section-shell lifestyle-copy reveal">
+          <p class="eyebrow">Lifestyle</p>
+          <h2 id="lifestyle-title">Guidance that travels with you.</h2>
+          <p>
+            The outdoor companion experience brings nutrition prompts into the day, including
+            iPhone notifications like &ldquo;Energy Boost Time: Recommended 4 Cashews.&rdquo;
+          </p>
+        </div>
+      </section>
+
+      <section class="section-shell testimonials-section" id="testimonials" aria-labelledby="stories-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Customer Testimonials</p>
+          <h2 id="stories-title">Real stories, real routines.</h2>
+        </div>
+        <div class="testimonial-carousel reveal" aria-label="Customer testimonial carousel">
+          <button class="carousel-button" type="button" data-carousel="prev" aria-label="Previous testimonial">
+            &lsaquo;
+          </button>
+          <div class="testimonial-track" id="testimonialTrack"></div>
+          <button class="carousel-button" type="button" data-carousel="next" aria-label="Next testimonial">
+            &rsaquo;
+          </button>
+        </div>
+      </section>
+
+      <section class="section-shell retail-section" id="retail" aria-labelledby="retail-title">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Retail Experience</p>
+          <h2 id="retail-title">The Future of Precision Nutrition.</h2>
+        </div>
+        <figure class="retail-visual reveal">
+          <img
+            src="./assets/retail-display.webp"
+            alt="Apple Store-inspired retail table showing Smart Nut Box color variations and Viva Nuts packaging"
+            loading="lazy"
+            decoding="async"
+            width="432"
+            height="243"
+          />
+        </figure>
+        <div class="color-grid" id="colorGrid" aria-label="Product color variations"></div>
+      </section>
+
+      <section class="final-cta" aria-labelledby="final-title">
+        <div class="final-inner reveal">
+          <p class="eyebrow">Apple x Viva Nuts</p>
+          <h2 id="final-title">Transform Your Daily Nutrition.</h2>
+          <p>Powered by Apple Intelligence. Inspired by Viva Nuts.</p>
+          <div class="button-row">
+            <a class="button button-light" href="#features">Learn More</a>
+            <a class="button button-dark" href="#hero">Join the Future</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js" defer></script>
+  </body>
+</html>
